@@ -15,7 +15,7 @@ Del navegador vamos a utilizar también la consola que muestra información sobr
 Gramática y tipos
 JS es case-sensitive (distingue entre mayúsculas y minúsculas). Por ejemplo: 
 
-`var Edad = 18;
+`var Edad = 18;`
 
-var edad = 21;`
+`var edad = 21;`
 
