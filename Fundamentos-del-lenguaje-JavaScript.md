@@ -20,3 +20,11 @@ JS es case-sensitive (distingue entre mayúsculas y minúsculas). Por ejemplo:
 
 `var edad = 21;`
 
+Edad no es la misma variable que edad.
+
+El final de cada sentencia lleva un ; (punto y coma)
+
+
+## Comentarios
+Hay 2 tipos de comentarios: de una sola línea y de varias líneas. Ejemplo comentario de una sola línea:
+
