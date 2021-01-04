@@ -10,13 +10,13 @@ JavaScript
 [4.	Estructuras de datos en JS](https://github.com/fabiansato/javascript-cheatsheet/wiki/4.-Estructura-de-datos-en-JS)
 
 # Integración JS y HTML
-[1.	Integración JS y HTML](
+[1.	Integración JS y HTML](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.1.-Integraci%C3%B3n-JS-y-HTML)
 
-[2.	Introducción y manejo del DOM](
+[2.	Introducción y manejo del DOM](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.2-Introducci%C3%B3n-y-manejo-del-DOM)
 
-[3.	Selectores](
+[3.	Selectores](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.3-Selectores)
 
-[4.	Propiedades más utilizadas](
+[4.	Propiedades más utilizadas](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.4-Propiedades-m%C3%A1s-utilizadas)
 
-[5.	Eventos más utilizados](
+[5.	Eventos más utilizados](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.5-Eventos-m%C3%A1s-utilizados)
 
