@@ -1,5 +1,5 @@
 JavaScript
-# El lenguaje JavaScript, variables y estructuras
+# 1 El lenguaje JavaScript, variables y estructuras
 
 [1.	Fundamentos del lenguaje JavaScript](https://github.com/fabiansato/javascript-cheatsheet/wiki/1.-Fundamentos-del-lenguaje-JavaScript)
 
@@ -9,7 +9,7 @@ JavaScript
 
 [4.	Estructuras de datos en JS](https://github.com/fabiansato/javascript-cheatsheet/wiki/4.-Estructura-de-datos-en-JS)
 
-# Integración JS y HTML
+# 2 Integración JS y HTML
 [1.	Integración JS y HTML](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.1.-Integraci%C3%B3n-JS-y-HTML)
 
 [2.	Introducción y manejo del DOM](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.2-Introducci%C3%B3n-y-manejo-del-DOM)
