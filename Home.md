@@ -1,13 +1,13 @@
 JavaScript
 # 1 El lenguaje JavaScript, variables y estructuras
 
-[1.	Fundamentos del lenguaje JavaScript](https://github.com/fabiansato/javascript-cheatsheet/wiki/1.-Fundamentos-del-lenguaje-JavaScript)
+[1.	Fundamentos del lenguaje JavaScript](https://github.com/fabiansato/javascript-cheatsheet/wiki/1.1-Fundamentos-del-lenguaje-JavaScript)
 
-[2.	Introducción a los conceptos básicos de JavaScript](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.-Introducci%C3%B3n-a-los-conceptos-b%C3%A1sicos-de-JavaScript)
+[2.	Introducción a los conceptos básicos de JavaScript](https://github.com/fabiansato/javascript-cheatsheet/wiki/1.2.-Introducci%C3%B3n-a-los-conceptos-b%C3%A1sicos-de-JavaScript)
 
-[3.	Variables en JS](https://github.com/fabiansato/javascript-cheatsheet/wiki/3.-Variables-en-JS)
+[3.	Variables en JS](https://github.com/fabiansato/javascript-cheatsheet/wiki/1.3.-Variables-en-JS)
 
-[4.	Estructuras de datos en JS](https://github.com/fabiansato/javascript-cheatsheet/wiki/4.-Estructura-de-datos-en-JS)
+[4.	Estructuras de datos en JS](https://github.com/fabiansato/javascript-cheatsheet/wiki/1.4.-Estructura-de-datos-en-JS)
 
 # 2 Integración JS y HTML
 [1.	Integración JS y HTML](https://github.com/fabiansato/javascript-cheatsheet/wiki/2.1.-Integraci%C3%B3n-JS-y-HTML)
