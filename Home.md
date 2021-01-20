@@ -22,14 +22,23 @@ JavaScript
 
 # 3 Asincronismo
 [1 . Concepto de asincronismo](https://github.com/fabiansato/javascript-cheatsheet/wiki/3.1-Concepto-de-asincronismo)
+
 [2 . Callbacks](https://github.com/fabiansato/javascript-cheatsheet/wiki/3.2-Callbacks)
+
 [3 . Promises](https://github.com/fabiansato/javascript-cheatsheet/wiki/3.3-Promises)
+
 [4 . Async Away](https://github.com/fabiansato/javascript-cheatsheet/wiki/3.4--Async-Away)
+
 [5 . Ejemplo de asincronismo](https://github.com/fabiansato/javascript-cheatsheet/wiki/3.5--Ejemplo-de-asincronismo-en-JS)
+
 
 # 4 Funciones anónimas y funciones arrow
 [1 . Funciones anónimas]()
+
 [2 . Funciones Arrow]()
+
 [3 . Ejemplo de funciones anónimas]()
+
 [4 . Ejemplo de funciones arrow]()
+
 [5 . Trabajo]()
