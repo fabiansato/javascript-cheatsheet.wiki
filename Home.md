@@ -42,3 +42,41 @@ JavaScript
 [4 . Ejemplo de funciones arrow]()
 
 [5 . Trabajo]()
+
+1- introduccion
+2- variables
+3- strings o cadenas de textos
+4- numeros
+5- operadores
+6- booleans
+7- objetos
+8- arrays o arreglos
+9- vectores
+10- funciones en javascript
+11- estructuras de control
+12- iteradores
+13- array methods
+14- javascript dom
+15- eventos en javascript
+16- localstorage
+17- fechas en javascript
+18- protoypes
+19- programacion orientada a objetos en javascritp
+20- set maps y symbols
+21- modulos en javascript
+22- indexdb bases de datos real
+23- promises, callbacks y asincronismo en javascripts
+24- apis en javascriptfetch api para obter datos de otros servidores o apis
+25- async await en javascript
+26- functional javascript  
+27- debug, medir performance y seguridad
+28- testing
+29- jest
+30- cypress
+31- webpack eslint, babel
+
+react
+nodjs
+mongodb
+electron
+
